@@ -1,1 +1,3 @@
-Welcome to the DSP-HUB wiki!
+# Training videos are available here: 
+
+[Vimeo channel with training Videos](https://vimeo.com/channels/powertraining)
